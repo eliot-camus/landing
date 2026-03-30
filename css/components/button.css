@@ -1,0 +1,17 @@
+.btn-blue {
+  background-color: #E65100;
+  padding: 18px 30px;
+  border-radius: 50px;
+  color: white;
+  font-weight: bold;
+  font-family: 'Montserrat', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  display: inline-block;
+}
+
+.btn-blue:hover {
+  background-color: #BF360C;
+  transform: translateY(-3px);
+}
